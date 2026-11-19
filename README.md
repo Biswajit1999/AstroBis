@@ -281,3 +281,17 @@ Create a cinematic but scientifically grounded AstroBis banner: a dark space-ope
 ## License
 
 Released under the MIT License.
+
+## Research evidence and downloads
+
+- [Download the machine-readable table profiles](evidence/table-profiles.json) for 1 archived tables. Open `table-evidence.html` from the checkout for the coverage chart.
+- Start with [Apod](public/data/apod.json), [Bright stars](public/data/bright-stars.json), [Exoplanets](public/data/exoplanets.json).
+
+Run these commands from the repository root to rebuild the published evidence.
+
+```sh
+python scripts/evidence_catalog.py
+python scripts/render_evidence_page.py
+python scripts/profile_evidence_tables.py
+python scripts/render_table_profiles.py
+```
