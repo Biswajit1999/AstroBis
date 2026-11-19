@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "project": "AstroBis",
+  "tables": [
+    {
+      "path": "public/data/neo-albedo-sensitivity.csv",
+      "label": "Neo albedo sensitivity",
+      "role": "Data and provenance",
+      "rows": 5,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "albedo",
+          "blank": 0,
+          "text": 0,
+          "finite": 5,
+          "nonfinite": 0,
+          "minimum": 0.05,
+          "maximum": 0.25
+        },
+        {
+          "name": "nominal_close_at_or_above_140m",
+          "blank": 0,
+          "text": 0,
+          "finite": 5,
+          "nonfinite": 0,
+          "minimum": 61.0,
+          "maximum": 122.0
+        },
+        {
+          "name": "robust_close_at_or_above_140m",
+          "blank": 0,
+          "text": 0,
+          "finite": 5,
+          "nonfinite": 0,
+          "minimum": 59.0,
+          "maximum": 109.0
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}
