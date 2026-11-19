@@ -1,0 +1,272 @@
+{
+  "schema": 1,
+  "project": "AstroBis",
+  "repository": "https://github.com/Biswajit1999/AstroBis",
+  "files": [
+    {
+      "label": "Apod",
+      "path": "public/data/apod.json",
+      "role": "Data and provenance",
+      "bytes": 735,
+      "sha256": "f80219e0a8ba93faa0f26a1a83d3041b5506bc330248a9c501225bba58d4a1bb",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "generatedAt",
+        "source",
+        "sourceUrl",
+        "date",
+        "title",
+        "explanation",
+        "copyright"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Bright stars",
+      "path": "public/data/bright-stars.json",
+      "role": "Data and provenance",
+      "bytes": 138095,
+      "sha256": "368da73cd527aed9f4777c3a6f733bc02803f47989d087243c2eee04018320f3",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "generatedAt",
+        "source",
+        "url",
+        "count",
+        "data"
+      ],
+      "arrays": {
+        "data": 420
+      }
+    },
+    {
+      "label": "Exoplanets",
+      "path": "public/data/exoplanets.json",
+      "role": "Data and provenance",
+      "bytes": 3248234,
+      "sha256": "038d6c6f48842aa1d79814383c5a92a9bc5ab71615c96a6b4375f9eb5b751827",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "generatedAt",
+        "source",
+        "query",
+        "countQueries",
+        "count",
+        "meta",
+        "data"
+      ],
+      "arrays": {
+        "data": 6354
+      }
+    },
+    {
+      "label": "Home stats",
+      "path": "public/data/home-stats.json",
+      "role": "Data and provenance",
+      "bytes": 821,
+      "sha256": "5a47ad78a3f1e2bebca0ecf534f8bb20a428da9150107ad090f76c78d96e661e",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "schemaVersion",
+        "generatedAt",
+        "sourceGeneratedAt",
+        "source",
+        "exoplanetQuery",
+        "stats",
+        "notes"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Iss tle",
+      "path": "public/data/iss-tle.json",
+      "role": "Data and provenance",
+      "bytes": 414,
+      "sha256": "59d50295fd4acecbbf664ce5b680dddfbf4c047810c0d32ce1b04aba8b3a647a",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "generatedAt",
+        "source",
+        "url",
+        "name",
+        "line1",
+        "line2",
+        "epoch"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Mars map",
+      "path": "public/data/mars-map.json",
+      "role": "Data and provenance",
+      "bytes": 12319,
+      "sha256": "eb13cad8db64de0977fa47efcebd96e582a825e9ffb332b4621c3c9c2224f6e9",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "schemaVersion",
+        "generatedAt",
+        "body",
+        "textures",
+        "sources",
+        "features",
+        "landingSites"
+      ],
+      "arrays": {
+        "sources": 5,
+        "features": 16,
+        "landingSites": 10,
+        "moons": 2
+      }
+    },
+    {
+      "label": "Moon counts",
+      "path": "public/data/moon-counts.json",
+      "role": "Data and provenance",
+      "bytes": 583,
+      "sha256": "6744fee8585d958b473f2792865825f60c146782a2edb828fb698c1a0e556d27",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "schemaVersion",
+        "asOf",
+        "source",
+        "notes",
+        "counts"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Neo albedo sensitivity",
+      "path": "public/data/neo-albedo-sensitivity.csv",
+      "role": "Data and provenance",
+      "bytes": 123,
+      "sha256": "3bf52567fd90e193c71ca61c5a4867251b462d2f646463709a423b60e7b42ffe",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 5,
+      "columns": 3,
+      "headers": [
+        "albedo",
+        "nominal_close_at_or_above_140m",
+        "robust_close_at_or_above_140m"
+      ],
+      "preview": [
+        [
+          "0.05",
+          "122",
+          "109"
+        ],
+        [
+          "0.1",
+          "92",
+          "86"
+        ],
+        [
+          "0.14",
+          "75",
+          "72"
+        ],
+        [
+          "0.2",
+          "65",
+          "63"
+        ]
+      ]
+    },
+    {
+      "label": "Neo approaches",
+      "path": "public/data/neo-approaches.json",
+      "role": "Data and provenance",
+      "bytes": 2333152,
+      "sha256": "633cee41d8cbab84f8ed037106b15b36088abce4bcca4c767df6e826d8f679b1",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "generatedAt",
+        "source",
+        "query",
+        "count",
+        "total",
+        "fields",
+        "data"
+      ],
+      "arrays": {
+        "fields": 14,
+        "data": 7500
+      }
+    },
+    {
+      "label": "Neo sensitivity",
+      "path": "public/data/neo-sensitivity.json",
+      "role": "Data and provenance",
+      "bytes": 3337,
+      "sha256": "6807f5da3dc07396dbbb8b2bb02f32eb646fae2c257e563d4dfa203de65d217d",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "schemaVersion",
+        "label",
+        "source",
+        "generatedAt",
+        "apiSignature",
+        "query",
+        "coverage"
+      ],
+      "arrays": {
+        "claimBoundary": 4
+      }
+    },
+    {
+      "label": "Small body visitors",
+      "path": "public/data/small-body-visitors.json",
+      "role": "Data and provenance",
+      "bytes": 23469,
+      "sha256": "5d565a24b419f32d0b25baf4644894083f9cb0a6a3bd7f1d31c057fb0a859dd2",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "generatedAt",
+        "source",
+        "query",
+        "count",
+        "data"
+      ],
+      "arrays": {
+        "query": 3,
+        "data": 3
+      }
+    },
+    {
+      "label": "World ops",
+      "path": "public/data/world-ops.json",
+      "role": "Data and provenance",
+      "bytes": 826382,
+      "sha256": "6621f8e06408b8717184a9061e3e944f2ac587466ecc2eca89cd065347fb904b",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "schemaVersion",
+        "generatedAt",
+        "sources",
+        "events",
+        "satellites",
+        "launches",
+        "news"
+      ],
+      "arrays": {
+        "sources": 29,
+        "events": 210,
+        "satellites": 1141,
+        "launches": 64,
+        "news": 72,
+        "media": 14
+      }
+    }
+  ]
+}

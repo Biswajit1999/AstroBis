@@ -1,0 +1,66 @@
+{
+  "project": "AstroBis",
+  "repository": "https://github.com/Biswajit1999/AstroBis",
+  "files": [
+    {
+      "label": "Apod",
+      "path": "public/data/apod.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Bright stars",
+      "path": "public/data/bright-stars.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Exoplanets",
+      "path": "public/data/exoplanets.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Home stats",
+      "path": "public/data/home-stats.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Iss tle",
+      "path": "public/data/iss-tle.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Mars map",
+      "path": "public/data/mars-map.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Moon counts",
+      "path": "public/data/moon-counts.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Neo albedo sensitivity",
+      "path": "public/data/neo-albedo-sensitivity.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Neo approaches",
+      "path": "public/data/neo-approaches.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Neo sensitivity",
+      "path": "public/data/neo-sensitivity.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Small body visitors",
+      "path": "public/data/small-body-visitors.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "World ops",
+      "path": "public/data/world-ops.json",
+      "role": "Data and provenance"
+    }
+  ]
+}
